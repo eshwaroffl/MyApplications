@@ -2,7 +2,7 @@
 
 **A showcase of my software development projects, technologies, and live demos.**
 
-[Projects](#-projects) · [Tech Stack](#️-technologies--tools) · [Contact](#-connect-with-me)
+[Projects](#-projects) · [Contact](#-connect-with-me)
 
 ## 👋 About
 
