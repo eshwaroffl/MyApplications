@@ -17,7 +17,7 @@ An AI-powered blockchain analytics platform that classifies Ethereum wallet beha
 
 A personal finance management application designed to help users track income, manage expenses, and monitor their budgets. Helps users understand spending habits and organize their finances effectively.
 
-**Live Demo:** [🌐 View BudgetFlow](https://your-budgetflow-link.com)
+**Live Demo:** [🌐 View BudgetFlow](https://budgetflowweb.vercel.app/)
 
 **Screenshots**
 
@@ -30,7 +30,7 @@ A personal finance management application designed to help users track income, m
 
 An AI-powered career assistance platform designed to help users explore career opportunities, improve their resumes, and prepare for job interviews. Provides personalized career guidance to support professional development.
 
-**Live Demo:** [🌐 View AI Career Companion](https://your-ai-career-companion-link.com)
+**Live Demo:** [🌐 View AI Career Companion](https://jarviscareercompanion.vercel.app/)
 
 **Screenshots**
 
@@ -43,7 +43,7 @@ An AI-powered career assistance platform designed to help users explore career o
 
 An AI-powered chat application inspired by Google Gemini, featuring a conversational interface for interacting with an AI assistant. Designed to provide a clean and interactive AI chat experience.
 
-**Live Demo:** [🌐 View Gemini Clone](https://your-gemini-clone-link.com)
+**Live Demo:** [🌐 View Gemini Clone](https://geminicloneweb.vercel.app/)
 
 **Screenshots**
 
@@ -82,7 +82,7 @@ A cloud-based file management application designed to help users upload, organiz
 
 A web application inspired by Google Search, featuring a familiar search interface and a clean, minimal design. Recreates the look and feel of a popular search experience as a frontend development project.
 
-**Live Demo:** [🌐 View Google Clone](https://your-google-clone-link.com)
+**Live Demo:** [🌐 View Google Clone](https://eshwaroffl.github.io/GoogleClone/)
 
 **Screenshots**
 
@@ -95,11 +95,24 @@ A web application inspired by Google Search, featuring a familiar search interfa
 
 A video-sharing interface inspired by YouTube, designed to showcase video thumbnails, navigation, and a familiar browsing experience. Demonstrates frontend development and responsive UI design skills.
 
-**Live Demo:** [🌐 View YouTube Clone](https://your-youtube-clone-link.com)
+**Live Demo:** [🌐 View YouTube Clone](https://eshwaroffl.github.io/YoutubeClone/)
 
 **Screenshots**
 
 <div align="center">
   <img src="screenshots/youtube-clone-home.png" alt="YouTube Clone Home Page" width="48%" />
   <img src="screenshots/youtube-clone-player.png" alt="YouTube Clone Video Player" width="48%" />
+</div>
+
+### 9. JavaScript Chatbot
+
+A lightweight chatbot built with JavaScript that provides an interactive conversational interface and responds to user messages. Demonstrates core JavaScript concepts, event handling, and dynamic DOM manipulation.
+
+**Live Demo:** [🌐 View JavaScript Chatbot](https://eshwaroffl.github.io/ChatBot/)
+
+**Screenshots**
+
+<div align="center">
+  <img src="screenshots/chatbot-home.png" alt="JavaScript Chatbot Home Page" width="48%" />
+  <img src="screenshots/chatbot-conversation.png" alt="JavaScript Chatbot Conversation" width="48%" />
 </div>
