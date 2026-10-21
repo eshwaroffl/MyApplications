@@ -55,13 +55,6 @@ Add a short description of the application, highlighting its purpose and the val
   <img src="screenshots/project3-dashboard.png" alt="Project 3 Dashboard" width="48%" />
 </div>
 
-## 🛠️ Technologies & Tools
-
-- **Frontend:** React.js, JavaScript, Tailwind CSS
-- **Backend:** Spring Boot, Node.js, Express.js
-- **Databases:** PostgreSQL, MongoDB
-- **AI / Machine Learning:** Python, Pandas, NumPy, Scikit-learn
-- **Tools & Platforms:** Git, GitHub, Postman, Vercel
 
 ## 📫 Connect With Me
 
