@@ -14,7 +14,6 @@ Welcome to my project portfolio! This repository highlights selected projects I'
 
 An AI-powered blockchain analytics platform that classifies Ethereum wallet behavior using machine learning. It provides explainable insights into wallet activity through interactive visualizations and analysis reports.
 
-**Tech Stack:** React · JavaScript · Tailwind CSS · Spring Boot · PostgreSQL · Python · FastAPI
 
 **Live Demo:** [🌐 View CryptoTrace AI](https://your-live-demo-link.com)
 
@@ -29,7 +28,6 @@ An AI-powered blockchain analytics platform that classifies Ethereum wallet beha
 
 Add a concise two-line description explaining what this project does, its main features, and the problem it solves.
 
-**Tech Stack:** Technology 1 · Technology 2 · Technology 3
 
 **Live Demo:** [🌐 View Live Project](https://your-project-2-link.com)
 
@@ -44,7 +42,6 @@ Add a concise two-line description explaining what this project does, its main f
 
 Add a short description of the application, highlighting its purpose and the value it provides to users.
 
-**Tech Stack:** Technology 1 · Technology 2 · Technology 3
 
 **Live Demo:** [🌐 View Live Project](https://your-project-3-link.com)
 
@@ -58,7 +55,7 @@ Add a short description of the application, highlighting its purpose and the val
 
 ## 📫 Connect With Me
 
-- **GitHub:** [@eshwaroffl](https://github.com/eshwaroffl)
+- **GitHub:** [View Profile](https://github.com/eshwaroffl)
 - **LinkedIn:** [Eshwar on LinkedIn](https://www.linkedin.com/in/eshwaroffl)
 - **Portfolio:** [My Portfolio Website](https://eshwaroffl.vercel.app)
 
