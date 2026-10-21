@@ -1,21 +1,21 @@
-# 🚀 Eshwar's Project Portfolio
+# Project Portfolio
 
-**A showcase of my software development projects, technologies, and live demos.**
+**A showcase of my software development projects, technologies, and live demos**
 
 [Projects](#-projects) · [Contact](#-connect-with-me)
 
 ## 👋 About
 
-Welcome to my project portfolio! This repository highlights selected projects I've built, the technologies behind them, and links to their live demos. Project source code is maintained in private repositories where applicable.
+Welcome to my project portfolio! This repository highlights selected projects I've built, the technologies behind them, and links to their live demos. Project source code is maintained in private repositories where applicable
 
 ## 📌 Projects
 
 ### 1. CryptoTrace AI
 
-An AI-powered blockchain analytics platform that classifies Ethereum wallet behavior using machine learning. It provides explainable insights into wallet activity through interactive visualizations and analysis reports.
+An AI-powered blockchain analytics platform that classifies Ethereum wallet behavior using machine learning. It provides explainable insights into wallet activity through interactive visualizations and analysis reports
 
 
-**Live Demo:** [🌐 View CryptoTrace AI](https://your-live-demo-link.com)
+**Live Demo:** [🌐 View CryptoTrace AI](https://thecryptotrace.vercel.app/)
 
 **Screenshots**
 
