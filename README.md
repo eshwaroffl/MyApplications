@@ -1,19 +1,8 @@
-# Project Portfolio
-
-**A showcase of my software development projects, technologies, and live demos**
-
-[Projects](#-projects) · [Contact](#-connect-with-me)
-
-## 👋 About
-
-Welcome to my project portfolio! This repository highlights selected projects I've built, the technologies behind them, and links to their live demos. Project source code is maintained in private repositories where applicable
-
 ## 📌 Projects
 
 ### 1. CryptoTrace AI
 
-An AI-powered blockchain analytics platform that classifies Ethereum wallet behavior using machine learning. It provides explainable insights into wallet activity through interactive visualizations and analysis reports
-
+An AI-powered blockchain analytics platform that classifies Ethereum wallet behavior using machine learning. It provides explainable insights into wallet activity through interactive visualizations and analysis reports.
 
 **Live Demo:** [🌐 View CryptoTrace AI](https://thecryptotrace.vercel.app/)
 
@@ -24,41 +13,93 @@ An AI-powered blockchain analytics platform that classifies Ethereum wallet beha
   <img src="screenshots/cryptotrace-analysis.png" alt="CryptoTrace AI Wallet Analysis" width="48%" />
 </div>
 
-### 2. Project Name
+### 2. BudgetFlow
 
-Add a concise two-line description explaining what this project does, its main features, and the problem it solves.
+A personal finance management application designed to help users track income, manage expenses, and monitor their budgets. Helps users understand spending habits and organize their finances effectively.
 
-
-**Live Demo:** [🌐 View Live Project](https://your-project-2-link.com)
-
-**Screenshots**
-
-<div align="center">
-  <img src="screenshots/project2-home.png" alt="Project 2 Home Page" width="48%" />
-  <img src="screenshots/project2-feature.png" alt="Project 2 Main Feature" width="48%" />
-</div>
-
-### 3. Project Name
-
-Add a short description of the application, highlighting its purpose and the value it provides to users.
-
-
-**Live Demo:** [🌐 View Live Project](https://your-project-3-link.com)
+**Live Demo:** [🌐 View BudgetFlow](https://your-budgetflow-link.com)
 
 **Screenshots**
 
 <div align="center">
-  <img src="screenshots/project3-home.png" alt="Project 3 Home Page" width="48%" />
-  <img src="screenshots/project3-dashboard.png" alt="Project 3 Dashboard" width="48%" />
+  <img src="screenshots/budgetflow-dashboard.png" alt="BudgetFlow Dashboard" width="48%" />
+  <img src="screenshots/budgetflow-expenses.png" alt="BudgetFlow Expense Tracking" width="48%" />
 </div>
 
+### 3. AI Career Companion
 
-## 📫 Connect With Me
+An AI-powered career assistance platform designed to help users explore career opportunities, improve their resumes, and prepare for job interviews. Provides personalized career guidance to support professional development.
 
-- **GitHub:** [View Profile](https://github.com/eshwaroffl)
-- **LinkedIn:** [Eshwar on LinkedIn](https://www.linkedin.com/in/eshwaroffl)
-- **Portfolio:** [My Portfolio Website](https://eshwaroffl.vercel.app)
+**Live Demo:** [🌐 View AI Career Companion](https://your-ai-career-companion-link.com)
+
+**Screenshots**
 
 <div align="center">
-  <h3>⭐ Thanks for visiting my project portfolio!</h3>
+  <img src="screenshots/career-companion-home.png" alt="AI Career Companion Home Page" width="48%" />
+  <img src="screenshots/career-companion-dashboard.png" alt="AI Career Companion Dashboard" width="48%" />
+</div>
+
+### 4. Gemini Clone
+
+An AI-powered chat application inspired by Google Gemini, featuring a conversational interface for interacting with an AI assistant. Designed to provide a clean and interactive AI chat experience.
+
+**Live Demo:** [🌐 View Gemini Clone](https://your-gemini-clone-link.com)
+
+**Screenshots**
+
+<div align="center">
+  <img src="screenshots/gemini-clone-home.png" alt="Gemini Clone Home Page" width="48%" />
+  <img src="screenshots/gemini-clone-chat.png" alt="Gemini Clone Chat Interface" width="48%" />
+</div>
+
+### 5. Personal Portfolio Website
+
+A personal developer portfolio showcasing my projects, technical skills, and software development journey. Provides visitors with access to my work, live projects, and professional contact information.
+
+**Live Demo:** [🌐 View Portfolio Website](https://eshwaroffl.vercel.app)
+
+**Screenshots**
+
+<div align="center">
+  <img src="screenshots/portfolio-home.png" alt="Portfolio Home Page" width="48%" />
+  <img src="screenshots/portfolio-projects.png" alt="Portfolio Projects Section" width="48%" />
+</div>
+
+### 6. Cloud Box
+
+A cloud-based file management application designed to help users upload, organize, and access files through a web interface. Provides a convenient way to manage digital files in one place.
+
+**Live Demo:** [🌐 View Cloud Box](https://your-cloud-box-link.com)
+
+**Screenshots**
+
+<div align="center">
+  <img src="screenshots/cloudbox-home.png" alt="Cloud Box Home Page" width="48%" />
+  <img src="screenshots/cloudbox-files.png" alt="Cloud Box File Manager" width="48%" />
+</div>
+
+### 7. Google Clone
+
+A web application inspired by Google Search, featuring a familiar search interface and a clean, minimal design. Recreates the look and feel of a popular search experience as a frontend development project.
+
+**Live Demo:** [🌐 View Google Clone](https://your-google-clone-link.com)
+
+**Screenshots**
+
+<div align="center">
+  <img src="screenshots/google-clone-home.png" alt="Google Clone Home Page" width="48%" />
+  <img src="screenshots/google-clone-results.png" alt="Google Clone Search Results" width="48%" />
+</div>
+
+### 8. YouTube Clone
+
+A video-sharing interface inspired by YouTube, designed to showcase video thumbnails, navigation, and a familiar browsing experience. Demonstrates frontend development and responsive UI design skills.
+
+**Live Demo:** [🌐 View YouTube Clone](https://your-youtube-clone-link.com)
+
+**Screenshots**
+
+<div align="center">
+  <img src="screenshots/youtube-clone-home.png" alt="YouTube Clone Home Page" width="48%" />
+  <img src="screenshots/youtube-clone-player.png" alt="YouTube Clone Video Player" width="48%" />
 </div>
