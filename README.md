@@ -22,8 +22,8 @@ A personal finance management application designed to help users track income, m
 **Screenshots**
 
 <div align="center">
-  <img src="screenshots/budgetflow-dashboard.png" alt="BudgetFlow Dashboard" width="48%" />
-  <img src="screenshots/budgetflow-expenses.png" alt="BudgetFlow Expense Tracking" width="48%" />
+  <img src="screenshots/dashboard-budgetflow.jpeg" alt="BudgetFlow Dashboard" width="48%" />
+  <img src="screenshots/login-budgetflow.jpeg" alt="BudgetFlow Expense Tracking" width="48%" />
 </div>
 
 ### 3. AI Career Companion
