@@ -35,8 +35,8 @@ An AI-powered career assistance platform designed to help users explore career o
 **Screenshots**
 
 <div align="center">
-  <img src="screenshots/career-companion-home.png" alt="AI Career Companion Home Page" width="48%" />
-  <img src="screenshots/career-companion-dashboard.png" alt="AI Career Companion Dashboard" width="48%" />
+  <img src="screenshots/home-careercompanion.png" alt="AI Career Companion Home Page" width="48%" />
+  <img src="screenshots/interview-careercompanion.png" alt="AI Career Interview Page" width="48%" />
 </div>
 
 ### 4. Gemini Clone
