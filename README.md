@@ -48,8 +48,8 @@ An AI-powered chat application inspired by Google Gemini, featuring a conversati
 **Screenshots**
 
 <div align="center">
-  <img src="screenshots/gemini-clone-home.png" alt="Gemini Clone Home Page" width="48%" />
-  <img src="screenshots/gemini-clone-chat.png" alt="Gemini Clone Chat Interface" width="48%" />
+  <img src="screenshots/preview-gemini.png" alt="Gemini Clone Home Page" width="48%" />
+  <img src="screenshots/example-gemini.png" alt="Gemini Clone Chat Interface" width="48%" />
 </div>
 
 ### 5. Personal Portfolio Website
