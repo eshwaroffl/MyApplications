@@ -62,7 +62,7 @@ A personal developer portfolio showcasing my projects, technical skills, and sof
 
 <div align="center">
   <img src="screenshots/portfolio-home.png" alt="Portfolio Home Page" width="48%" />
-  <img src="screenshots/portfolio-projects.png" alt="Portfolio Projects Section" width="48%" />
+  <img src="screenshots/portfolio-contact.png" alt="Portfolio Contact Section" width="48%" />
 </div>
 
 ### 6. Cloud Box
@@ -75,7 +75,7 @@ A cloud-based file management application designed to help users upload, organiz
 
 <div align="center">
   <img src="screenshots/cloudbox-home.png" alt="Cloud Box Home Page" width="48%" />
-  <img src="screenshots/cloudbox-files.png" alt="Cloud Box File Manager" width="48%" />
+  <img src="screenshots/cloudbox-shared.png" alt="Cloud Box File Manager" width="48%" />
 </div>
 
 ### 7. Google Clone
