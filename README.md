@@ -87,8 +87,7 @@ A web application inspired by Google Search, featuring a familiar search interfa
 **Screenshots**
 
 <div align="center">
-  <img src="screenshots/google-clone-home.png" alt="Google Clone Home Page" width="48%" />
-  <img src="screenshots/google-clone-results.png" alt="Google Clone Search Results" width="48%" />
+  <img src="screenshots/google.png" alt="Google Clone Home Page" width="48%" />
 </div>
 
 ### 8. YouTube Clone
@@ -100,8 +99,7 @@ A video-sharing interface inspired by YouTube, designed to showcase video thumbn
 **Screenshots**
 
 <div align="center">
-  <img src="screenshots/youtube-clone-home.png" alt="YouTube Clone Home Page" width="48%" />
-  <img src="screenshots/youtube-clone-player.png" alt="YouTube Clone Video Player" width="48%" />
+  <img src="screenshots/youtube.png" alt="YouTube Clone Home Page" width="48%" />
 </div>
 
 ### 9. JavaScript Chatbot
@@ -113,6 +111,5 @@ A lightweight chatbot built with JavaScript that provides an interactive convers
 **Screenshots**
 
 <div align="center">
-  <img src="screenshots/chatbot-home.png" alt="JavaScript Chatbot Home Page" width="48%" />
-  <img src="screenshots/chatbot-conversation.png" alt="JavaScript Chatbot Conversation" width="48%" />
+  <img src="screenshots/chatbot.png" alt="JavaScript Chatbot Home Page" width="48%" />
 </div>
